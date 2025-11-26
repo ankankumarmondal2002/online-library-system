@@ -1,9 +1,19 @@
-import React from "react";
+// src/components/Navbar.jsx
+import React from 'react';
+import { NavLink } from 'react-router-dom';
 
 const Navbar = () => {
   return (
     <nav>
-      <h2>Online Library System</h2>
+      <NavLink to="/" style={{ marginRight: 20 }}>
+        Home
+      </NavLink>
+      <NavLink to="/books" style={{ marginRight: 20 }}>
+        Browse Books
+      </NavLink>
+      <NavLink to="/add">
+        Add Book
+      </NavLink>
     </nav>
   );
 };
