@@ -1,16 +1,45 @@
-# React + Vite
+# Online Library System (React + Vite)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is an **Online Library System** built for the React Assignment using:
 
-Currently, two official plugins are available:
+- Vite + React
+- React Router v6
+- Redux Toolkit + React-Redux
+- React Hook Form
+- UUID
+- Plain CSS
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features:
+- View book categories and popular books
+- Browse and search books
+- View details of a specific book
+- Add a new book (stored in Redux state)
+- See a custom 404 page without header
 
-## React Compiler
+> Note: All book data is kept in Redux state only .
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🏁 How to Run the Application
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 1. Clone the repository
+
+
+git clone <github-repo-url>.git
+
+2. Go inside the project folder
+
+
+cd online-library-system
+
+3. Install all required packages
+
+npm install
+
+
+4. Start the development server
+
+npm run dev
+
+5. Open the link shown in the terminal (http://localhost:5173)
+
